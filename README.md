@@ -36,5 +36,7 @@ or key needed.
 
 ## Deploying
 
-Hosted on Vercel (project `rasa-group-global`). Deploy from this folder with `vercel --prod`.
-Routes are client-side, so `vercel.json` rewrites every path that isn't a file to `index.html`.
+A push to `main` builds the Docker image (workflow `deploy.yml`). It does **not** deploy.
+To deploy: Actions → "Centralized Deployment Compro" → Run workflow on `main` (owner only).
+
+`vercel.json` (rewrites every path that isn't a file to `index.html`) is left from the earlier Vercel setup (to check).
