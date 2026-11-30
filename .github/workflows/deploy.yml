@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - 'main'
+  # A push to main only builds the image. The deploy job runs only when started by hand from main.
+  workflow_dispatch:
 
 jobs:
   build-and-push:
@@ -31,10 +33,11 @@ jobs:
 
   deploy:
     needs: build-and-push
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - name: Deploy via SSH
-        uses: appleboy/ssh-action@master
+        uses: appleboy/ssh-action@7eaf76671a0d7eec5d98ee897acda4f968735a17 # v1.2.0
         with:
           host: ${{ secrets.DO_HOST }}
           username: root
