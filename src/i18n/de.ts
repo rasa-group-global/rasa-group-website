@@ -14,7 +14,7 @@ const de: Dict = {
   },
   descriptions: {
     home: 'Wir bauen keine Cafés. Wir bauen die Zukunft der Gastronomie – mit indonesischer Exklusivität, deutscher Ingenieurskunst und einem skalierbaren Tech-Ökosystem.',
-    about: 'Erfahren Sie mehr über die Rasa Group Global, eine Hauptmarke der Rasa Global Investment L.L.C., unsere EUIPO-geschützten Markenrechte und unser Kernteam.',
+    about: 'Erfahren Sie mehr über die Rasa Group Global, eine Hauptmarke der Rasa Global Investment L.L.C., unsere Marken, unser geistiges Eigentum und unser Kernteam.',
     contact: 'Nehmen Sie Kontakt mit der Rasa Group Global auf – für Franchise-Partnerschaften, Standorte und Fragen zu unserem Gastronomie-Ökosystem.',
     imprint: 'Impressum der Rasa Group Global.',
     fallback: 'Wir bauen keine Cafés. Wir bauen die Zukunft der Gastronomie.',
@@ -59,19 +59,18 @@ const de: Dict = {
     heading: ['Nicht einfach nur ein Franchise. Eine skalierbare Infrastruktur.'],
     text: [
       'Wir limitieren unsere jährlichen Neueröffnungen, um Exzellenz zu garantieren.',
-      'Wir profitieren nicht von Eintrittsgebühren – wir reinvestieren massiv in deinen Start.',
+      'Deine Einstiegsgebühr investieren wir in dein Café: in Planung, Design und Eröffnung.',
       'Wir gewinnen nur, wenn du profitabel bist.',
     ],
   },
   heritage: {
-    heading: 'Indonesisches Erbe. Das globale Monopol.',
+    heading: 'Kaffees aus Indonesien, direkt bezogen',
     text: 'Während der Markt mit Konzepten aus Vietnam oder Thailand überflutet ist, hält Rasa die Schlüssel zum "verborgenen Juwel": Indonesien.',
     features: [
       {
         title: 'Exklusiver Zugang',
-        text: 'Wir halten die exklusiven Vertriebsrechte für Europa, die Türkei & GCC für Premium-Rohstoffe (z.B. Matcha, Kaffee, Kakao, Artisan-Tees, Sirup).',
+        text: 'Wir haben exklusive Vertriebsrechte für Europa, die Türkei und die GCC-Staaten für die Produkte der Partner-Plantagen, mit denen wir arbeiten.',
       },
-      { title: 'Der Burggraben', text: 'Kein Konkurrent kann unsere Lieferkette kopieren. Du verkaufst ein Produkt, das es sonst nirgendwo gibt.' },
     ],
   },
   ecosystem: {
@@ -82,8 +81,8 @@ const de: Dict = {
     ],
     cards: [
       {
-        title: 'Die "Rasa Bank" (0% Gebühren)',
-        text: 'Während andere 2,5 % an Kreditkartengebühren verlieren, zahlst du 0,00 % auf Wallet-Transaktionen. Wir lassen den Profit in deiner Tasche.',
+        title: 'Rasa Wallet',
+        text: 'Deine Gäste zahlen mit ihrem Guthaben in der Rasa App.',
       },
       {
         title: 'Meteo-Marketing KI',
@@ -193,7 +192,7 @@ const de: Dict = {
   about: {
     eyebrow: 'Über uns',
     title: 'Eigentumsrechte & geistiges Eigentum',
-    company: 'Rasa Global Investition',
+    company: 'Rasa Global Investment',
     ownership: {
       pre: 'Die Rasa Group Global ist die Hauptmarke der ',
       company: 'Rasa Global Investment L.L.C.',
@@ -201,11 +200,10 @@ const de: Dict = {
       owner: 'Osman Gedik',
       post: ' befindet und von ihm geführt wird.',
     },
-    ip: 'Unsere globale Markenidentität und unsere Markenzeichen sind offiziell beim Amt der Europäischen Union für geistiges Eigentum (EUIPO) registriert. Dies stellt sicher, dass unsere Dienstleistungen, Innovationen und geistigen Vermögenswerte nach internationalem Recht geschützt sind, und bietet unseren Partnern und Kunden die Sicherheit und Transparenz, die sie verdienen.',
+    ip: 'Wir schützen unsere Markenidentität durch Markenanmeldungen beim Amt der Europäischen Union für geistiges Eigentum (EUIPO). Einige unserer Marken sind eingetragen, andere sind noch in Prüfung. „Eingetragen“ sagen wir nur bei einer Marke, die eingetragen ist.',
     cta: 'Werden Sie Partner',
-    firstYear: ['Was ist im ersten ', 'Jahr möglich?'],
-    firstYearNote: '*abhängig von Ort, Situation und Verfügbarkeit',
-    stats: ['Umsatz', 'Profitieren', 'Zufriedener Kunde', 'Authentische Rezepte'],
+    firstYearNote: 'Was ein Café erwirtschaftet, hängt vom Standort, von der Größe und vom eigenen Einsatz des Partners ab. Zahlen besprechen wir nur im persönlichen Gespräch – mit allen Hintergründen.',
+    stats: ['Zufriedener Kunde', 'Authentische Rezepte'],
     ownCreations: '∞ Eigene Kreationen',
     teamHeading: ['Das Kernteam', 'Fachkompetenz & Verantwortung'],
     teamText: 'Hinter Rasa gibt es keinen anonymen Vorstand.',

@@ -140,29 +140,19 @@ export default function About() {
         <div className="flex w-full flex-col items-start gap-8 px-6 py-10 md:gap-6 md:px-8 lg:w-[1200px] lg:gap-8 lg:py-20">
           <Appear className="flex w-full flex-col items-center gap-[18px] overflow-clip md:gap-6">
             <Appear className="w-full">
-              {/* Framer keeps the trailing space of the first line, which nudges it left. */}
-              <h2 className={`${sectionTitle} whitespace-pre-wrap`}>
-                <Lines lines={t.firstYear} />
-              </h2>
-            </Appear>
-            <Appear className="w-full">
               <CharReveal key={t.firstYearNote} text={t.firstYearNote} className={subtitle} />
             </Appear>
           </Appear>
           <div className="flex w-full flex-col items-center justify-center gap-10 overflow-clip md:flex-row">
             <div className="flex w-full flex-col items-center justify-center gap-6 overflow-clip md:w-px md:flex-1 md:p-8 lg:h-[592px] lg:flex-row">
-              <div className="order-1 flex w-full flex-col items-center justify-center gap-2.5 overflow-clip md:flex-row lg:order-none lg:w-px lg:flex-1 lg:flex-col">
-                <Stat value="€ 493 K" label={t.stats[0]} />
-                <Stat value={'€ 170 K'} label={t.stats[1]} />
-              </div>
               <img
                 src={img('SoxEdt82bg6noiw3EsXtqVc48A.jpeg')}
                 alt=""
                 className="order-0 h-[401px] w-full flex-none rounded-xl object-cover md:h-[349px] md:rounded-[200px] lg:order-none lg:h-full lg:w-[362px]"
               />
               <div className="order-2 flex w-full flex-col items-start justify-center gap-2.5 overflow-clip md:flex-row lg:order-none lg:w-px lg:flex-1 lg:flex-col">
-                <Stat value="3,500+" label={t.stats[2]} />
-                <Stat value="65+" label={t.stats[3]} sub={t.ownCreations} />
+                <Stat value="3,500+" label={t.stats[0]} />
+                <Stat value="65+" label={t.stats[1]} sub={t.ownCreations} />
               </div>
             </div>
           </div>
