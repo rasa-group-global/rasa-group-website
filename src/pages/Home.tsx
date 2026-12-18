@@ -97,24 +97,6 @@ function SparkleIcon() {
 }
 
 /** Coffee cup; the small white pill on top of it forms the hole in the handle. */
-function CupIcon() {
-  return (
-    <>
-      <svg viewBox="0 0 24 24" className="h-6 w-6 overflow-visible" aria-hidden>
-        <path
-          d="M 8.842 0 L 8.842 2.526 M 13.895 0 L 13.895 2.526 M 16.421 7.579 C 17.119 7.579 17.684 8.144 17.684 8.842 L 17.684 18.947 C 17.684 21.738 15.422 24 12.632 24 L 5.053 24 C 2.262 24 0 21.738 0 18.947 L 0 8.842 C 0 8.144 0.566 7.579 1.263 7.579 L 18.947 7.579 C 21.738 7.579 24 9.841 24 12.632 C 24 15.422 21.738 17.684 18.947 17.684 L 17.684 17.684 M 3.789 0 L 3.789 2.526"
-          fill="#000"
-          stroke="#000"
-          strokeWidth={2}
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-      </svg>
-      <span className="absolute top-[calc(52.5%-3.5px)] left-[26px] z-[1] h-[7px] w-[5px] rounded-r-[50px] bg-white" />
-    </>
-  )
-}
-
 function Feature({
   icon,
   title,
