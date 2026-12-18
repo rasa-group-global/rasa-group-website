@@ -159,9 +159,6 @@ function Heritage() {
           <Feature title={t.features[0].title} icon={<SparkleIcon />} tabletLarge>
             {t.features[0].text}
           </Feature>
-          <Feature title={t.features[1].title} icon={<CupIcon />}>
-            {t.features[1].text}
-          </Feature>
         </Appear>
       </div>
     </section>
