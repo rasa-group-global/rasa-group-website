@@ -10,7 +10,7 @@ const en = {
   },
   descriptions: {
     home: "We don't build cafés. We build the future of gastronomy—combining Indonesian heritage, German engineering precision, and a scalable tech ecosystem.",
-    about: 'Learn about Rasa Group Global, a flagship brand of Rasa Global Investment L.L.C., our EUIPO-registered intellectual property, and our core leadership team.',
+    about: 'Learn about Rasa Group Global, a flagship brand of Rasa Global Investment L.L.C., our brands and intellectual property, and our core leadership team.',
     contact: 'Get in touch with Rasa Group Global to learn more about franchise partnerships, locations, and our scalable gastronomy ecosystem.',
     imprint: 'Legal notice (imprint) of Rasa Group Global.',
     fallback: "We don't build cafés. We build the future of gastronomy.",
@@ -56,19 +56,18 @@ const en = {
     heading: ['Not just another franchise.', 'A scalable infrastructure.'],
     text: [
       'We limit our annual openings to guarantee excellence.',
-      "We don't profit from entry fees - we reinvest heavily into your launch.",
+      "We invest your entry fee in your café: in planning, design and opening.",
       'We only win when you are profitable',
     ],
   },
   heritage: {
-    heading: 'Indonesian Heritage The Global Monopoly',
+    heading: 'Coffees from Indonesia, sourced directly',
     text: 'While the market is flooded with concepts from Vietnam or Thailand, Rasa holds the keys to the "Hidden Jewel" : Indonesia.',
     features: [
       {
         title: 'Exclusive Access',
-        text: 'We hold exclusive distribution rights for Europe, Turkiye & GCC for premium raw materials (e.g., Matcha, Coffee, Cacao, Artisan Tea, Sirup).',
+        text: 'We hold exclusive distribution rights for Europe, Türkiye and the GCC for the products of the partner plantations we work with.',
       },
-      { title: 'The Moat', text: 'No competitor can copy our supply chain. You sell a product that exists nowhere else' },
     ],
   },
   ecosystem: {
@@ -80,8 +79,8 @@ const en = {
     ],
     cards: [
       {
-        title: 'The "Rasa Bank" (0% Fees)',
-        text: 'While others lose 2.5% to credit card fees, you pay 0.00% on Wallet transactions. We keep the profit in your pocket.',
+        title: 'Rasa Wallet',
+        text: 'Your guests pay with their wallet in the Rasa App.',
       },
       {
         title: 'Meteo-Marketing AI',
@@ -203,12 +202,11 @@ const en = {
       owner: 'Osman Gedik.',
       post: '',
     },
-    ip: 'Our global brand identity and trademarks are officially registered with the European Union Intellectual Property Office (EUIPO). This ensures that our services, innovations, and intellectual assets are protected under international law, providing our clients with the security and transparency they deserve.',
+    ip: 'We protect our brand identity through trademark filings with the European Union Intellectual Property Office (EUIPO). Some of our marks are registered; others are still in examination. We use the word “registered” only for a mark that is registered.',
     cta: 'Become a Partner',
     /** Framer keeps the trailing space of the first line, which nudges it left. */
-    firstYear: ['What is possible in ', 'the first year:'],
-    firstYearNote: '*depending on location, situation & commitment',
-    stats: ['Turnover', 'Profit', 'Satisfied Customer', 'Authentic Recipes'],
+    firstYearNote: 'What a café earns depends on its location, its size and the partner’s own work. We talk about figures only in a personal conversation, with the full context.',
+    stats: ['Satisfied Customer', 'Authentic Recipes'],
     ownCreations: '∞ Own Creations',
     teamHeading: ['The Core Team', 'Expertise & Ownership'],
     teamText: 'Behind Rasa, there is no anonymous board.',
