@@ -48,8 +48,8 @@
         "@graph": [
           {
             "@type": "Organization",
-            "@id": "https://rasagroup.global/#organization",
-            "name": "Rasa Group Global",
+            "@id": "https://rasagroup.global/#llc",
+            "name": "Rasa Global Investment L.L.C.",
             "legalName": "Rasa Global Investment L.L.C.",
             "url": "https://rasagroup.global/",
             "logo": "https://rasagroup.global/apple-touch-icon.png",
@@ -58,14 +58,44 @@
               "@type": "Person",
               "name": "Osman Gedik"
             },
+            "brand": {
+              "@type": "Brand",
+              "@id": "https://rasagroup.global/#brand",
+              "name": "Rasa Group Global",
+              "url": "https://rasagroup.global/"
+            },
+            "sameAs": [
+              "https://rasagroup.global/",
+              "https://www.instagram.com/rasagroup.global/"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://rasakopi.coffee/#operator",
+            "name": "Rasa Kopi",
+            "legalName": "Osman Gedik, Rasa Kopi",
+            "url": "https://rasakopi.coffee/",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Jochbergweg 10",
+              "postalCode": "85748",
+              "addressLocality": "Garching b. München",
+              "addressCountry": "DE"
+            },
+            "founder": {
+              "@type": "Person",
+              "name": "Osman Gedik"
+            },
             "brand": [
               {
                 "@type": "Brand",
+                "@id": "https://rasakopi.coffee/#brand",
                 "name": "Rasa Kopi",
                 "url": "https://rasakopi.coffee/"
               },
               {
                 "@type": "Brand",
+                "@id": "https://rundum.rasakopi.coffee/#brand",
                 "name": "Rundum",
                 "url": "https://rundum.rasakopi.coffee/"
               },
@@ -79,14 +109,10 @@
               }
             ],
             "sameAs": [
-              "https://rasakopi.coffee/",
               "https://shop.rasakopi.coffee/",
               "https://franchise.rasakopi.coffee/",
               "https://rundum.rasakopi.coffee/",
-              "https://www.instagram.com/rasagroup.global/",
-              "https://www.instagram.com/rasakopi.coffee/",
-              "https://www.instagram.com/rasamatcha.cafe/",
-              "https://www.instagram.com/rasaindonesia.resto/"
+              "https://www.instagram.com/rasakopi.coffee/"
             ]
           },
           {
@@ -95,7 +121,7 @@
             "name": "Rasa Kopi München",
             "url": "https://rasakopi.coffee/",
             "parentOrganization": {
-              "@id": "https://rasagroup.global/#organization"
+              "@id": "https://rasakopi.coffee/#operator"
             },
             "address": {
               "@type": "PostalAddress",
@@ -120,7 +146,7 @@
             "url": "https://rasagroup.global/",
             "name": "Rasa Group Global",
             "publisher": {
-              "@id": "https://rasagroup.global/#organization"
+              "@id": "https://rasagroup.global/#llc"
             },
             "inLanguage": ["en", "de"]
           }

@@ -32,7 +32,7 @@ const de: Dict = {
     text: {
       pre: 'Die ',
       brand: 'Rasa Group Global',
-      post: ' bricht den Status quo: Wir kombinieren die unerschlossene Exklusivität Indonesiens mit deutscher Ingenieurskunst und einem skalierbaren Tech-Ökosystem, um ein strikt profitables Gastronomie-Geschäftsmodell zu schaffen.',
+      post: ' verbindet indonesische Kaffee-Herkunft, präzise Brühtechnik und vernetzte Gastronomie-Software zu einem skalierbaren Konzept.',
     },
     cta: 'Werden Sie Partner',
   },
@@ -43,7 +43,7 @@ const de: Dict = {
     items: [
       {
         tagline: 'Signature Crafted',
-        text: 'Unser Matcha wird extrem fein gemahlen, um seine natürliche grüne Farbe, sein weiches Aroma und sein klares Umami-Profil zu bewahren. Entwickelt für alle, die Fokus, Balance und reproduzierbare Qualität schätzen.',
+        text: 'Unser Matcha wird fein gemahlen, um seine natürliche kräftig grüne Farbe, sein weiches Aroma und seinen klaren Umami-Geschmack zu bewahren – für eine verlässliche Zubereitung.',
       },
       {
         tagline: 'Addicted to Quality',
@@ -51,16 +51,16 @@ const de: Dict = {
       },
       {
         tagline: 'Taste of Authenticity',
-        text: 'Rasa Indonesia bringt authentische, indonesische Hausmannskost zu einem globalen Publikum. Jedes Rezept nutzt Originalgewürze, traditionelle Techniken und sorgfältig ausgewählte Zutaten, um den echten Geschmack zu bewahren.',
+        text: 'Rasa Indonesia bringt indonesische Hausmannskost zu einem internationalen Publikum – inspiriert von authentischen regionalen Rezepten.',
       },
     ],
   },
   story: {
     heading: ['Nicht einfach nur ein Franchise. Eine skalierbare Infrastruktur.'],
     text: [
-      'Wir limitieren unsere jährlichen Neueröffnungen, um Exzellenz zu garantieren.',
+      'Klare Abläufe und strukturierte Vorbereitung für jedes Café.',
       'Deine Einstiegsgebühr investieren wir in dein Café: in Planung, Design und Eröffnung.',
-      'Wir gewinnen nur, wenn du profitabel bist.',
+      'Starke Partner machen das ganze Netzwerk stark.',
     ],
   },
   heritage: {
@@ -74,10 +74,10 @@ const de: Dict = {
     ],
   },
   ecosystem: {
-    heading: ['Das digitale Ökosystem.', 'Deine Profit-Maschine.'],
+    heading: ['Das digitale Ökosystem.', 'Alles aus einer Hand.'],
     text: [
-      'Wir sind ein Tech-Unternehmen, getarnt als Kaffeemarke. Unser proprietäres Ökosystem',
-      ' verbindet Finanzen, Operations und Kundenbindung zu einer unschlagbaren Einheit.',
+      'Wir verbinden Spezialitätenkaffee mit eigener Software:',
+      ' Betrieb, Bestellung und Kundenbindung greifen in einer Plattform ineinander.',
     ],
     cards: [
       {
@@ -85,51 +85,51 @@ const de: Dict = {
         text: 'Deine Gäste zahlen mit ihrem Guthaben in der Rasa App.',
       },
       {
-        title: 'Meteo-Marketing KI',
-        text: 'Es regnet? Die App bewirbt "Warmes Gebäck". Hitzewelle? Sie bewirbt "Iced Matcha". Wir automatisieren die Nachfrage basierend auf Wetter und Events.',
+        title: 'Vernetzte Aktionen (geplant)',
+        text: 'Rundum verbindet saisonale Angebote und Menü-Updates mit der Bestell-App; KI-gestützte Aktionen sind für 2027 geplant.',
       },
       {
         title: 'Das Abo-Modell',
-        text: 'Mit dem "Rasa Ritual" und Jahreskarten verwandeln wir volatile Laufkundschaft in garantierte, wiederkehrende Umsätze (MRR). Du startest den Monat mit bereits gesichertem Cashflow.',
+        text: 'Mit digitalen Mitgliedschaften und Prepaid-Pässen in der Rasa App gewinnen Partner wiederkehrende Stammgäste.',
       },
       {
-        title: 'Hardware-Free Strategie',
-        text: 'Keine teuren Kartenterminals. Das Smartphone des Kunden ist die Kasse (POS). Das reduziert dein Investitionsrisiko (CAPEX) drastisch.',
+        title: 'Schlanke Kassen-Hardware',
+        text: 'Gäste können direkt über ihr Smartphone bestellen und zahlen; das hält den Hardware-Bedarf am Tresen schlank neben Self-Order-Terminals (eigene TSE-Kasse ab Ende Q1 2027 geplant).',
       },
     ],
   },
   retail: {
-    heading: ['Innovationen im Einzelhandel', 'Umsatzsteigerung jenseits des Ladengeschäfts'],
-    text: 'Wir akzeptieren nicht, dass die Einnahmen am Ausgang aufhören.',
+    heading: ['Handel im Café', 'Auch für zu Hause'],
+    text: 'Gäste nehmen den Rasa-Geschmack direkt vom Café mit nach Hause.',
     boxes: [
       {
-        title: 'Heimökosystem',
-        text: 'Mithilfe von firmeneigenen Kapseln (mit kontrollierten Druckprofilen) und Tropfbeuteln monetarisieren Sie den Heimkonsum Ihrer Kunden.',
+        title: 'Kaffee für zu Hause',
+        text: 'Single-Origin-Bohnen und Brühformate aus unserem Online-Shop bringen das Café-Erlebnis in den Alltag zu Hause.',
       },
-      { title: 'Upselling', text: 'Jeder Kunde ist ein potenzieller Einzelhandelskäufer, was Ihren Umsatz pro Quadratmeter erhöht.' },
+      { title: 'Im Store', text: 'Handgeformte Gläser, Tumbler und Retail-Artikel ergänzen das tägliche Café-Geschäft.' },
     ],
   },
   process: {
     heading: ['Engineering Perfektion. Expertenwissen systematisiert.'],
-    text: 'Das größte Risiko in der Gastronomie? Gutes Fachpersonal zu finden. Wir haben dieses Risiko eliminiert.',
+    text: 'Verlässliche Café-Qualität braucht klare Abläufe. Standardisiertes Equipment und dokumentierte Rezepte erleichtern die Einarbeitung.',
     steps: [
-      { title: 'DIE UNICA PRO', text: 'Wir nutzen Technologie auf medizinischem Niveau, die reproduzierbare Qualität garantiert.' },
-      { title: 'AUTOMATISIERTE KONSISTENZ', text: 'Druckprofile und Temperaturen werden von der Cloud gesteuert, nicht vom Barista.' },
+      { title: 'DIE UNICA PRO', text: 'Gewerbliche Espresso-Technologie für stabile, wiederholbare Extraktionsparameter.' },
+      { title: 'DOKUMENTIERTE KONSISTENZ', text: 'Gespeicherte Brühparameter halten Druck und Temperatur stabil (Cloud-Sync der Rezepte ist geplant).' },
       {
         title: 'DAS ERGEBNIS',
-        text: 'Dein Kaffee in Berlin schmeckt exakt wie unserer in München – selbst wenn ein Anfänger hinter der Bar steht.',
+        text: 'Klare Rezepte und dokumentierte Zubereitung helfen Partner-Cafés zu verlässlicher Qualität.',
       },
     ],
     cta: 'Werden Sie Partner',
     showPhoto: 'Foto zeigen',
   },
   school: {
-    heading: ['Gastro Business School. ', 'Wir bauen Unternehmer auf.'],
-    text: ['Du kaufst ein Business, nicht nur eine Marke. Wir bieten Zugang zu Wissen, ', 'das normalerweise Tausende von Euro kostet.'],
+    heading: ['Gastro Business School. ', 'Strukturiertes Onboarding.'],
+    text: ['Strukturierte Schulungen und gemeinsame Playbooks begleiten Partner-Teams ', 'bei Start und laufendem Café-Betrieb.'],
     cards: [
-      { title: 'Tägliches Live-Coaching', text: 'Zweimal täglich Zugang zu Experten-Calls (Führung, Steuern, Marketing).' },
-      { title: 'Community', text: 'Du bist nie allein. Der Austausch mit erfahrenen Partnern verhindert Anfängerfehler.' },
-      { title: 'Der Effekt', text: 'Wir machen aus Quereinsteigern High-Performance CEOs.' },
+      { title: 'Onboarding & Austausch', text: 'Begleitete Einarbeitung in Betrieb, Marketing und Standortführung (laufende Partner-Runden geplant).' },
+      { title: 'Community', text: 'Du bist nie allein. Gemeinsame Playbooks und der geplante Austausch im Netzwerk helfen, vermeidbare Fehler zu umgehen.' },
+      { title: 'Der Effekt', text: 'Strukturiertes Onboarding gibt auch Quereinsteigern ab dem ersten Tag klare Abläufe an die Hand.' },
     ],
   },
   strategic: {
@@ -141,9 +141,9 @@ const de: Dict = {
   },
   receive: {
     items: [
-      { title: 'Maßgeschneidertes Interior Design', text: 'Individuelle Planung für deine Räumlichkeiten (Wert ca. 6.000 €).' },
+      { title: 'Maßgeschneidertes Interior Design', text: 'Individuelle Raumplanung für deinen Standort.' },
       { title: 'Premium Launch Kit', text: 'Erstausstattung an Kaffee, Matcha, Kakao und Tee, plus gebrandete Mitarbeiterkleidung.' },
-      { title: 'Operativer Support', text: 'Onboarding vor Ort und eine vollständig finanzierte erste Marketingwoche.' },
+      { title: 'Operativer Support', text: 'Onboarding vor Ort und Unterstützung beim Launch-Marketing zur Eröffnung.' },
     ],
     words: [
       { phone: ['Maßgeschneidertes', 'Interior', 'Design.'], other: ['Maßgeschneidertes', 'Interior', 'Design.'] },
@@ -153,7 +153,7 @@ const de: Dict = {
   },
   unica: {
     heading: 'Präzision erfordert das richtige Equipment',
-    text: 'Angetrieben von der Unica Pro, einer professionellen Espressomaschine, die für höchste Präzision und Konsistenz im Gastronomiebetrieb gebaut wurde. Die Maschine garantiert absolut stabile Extraktionsparameter, sodass jede Tasse ein verlässliches und raffiniertes Geschmacksprofil liefert.',
+    text: 'Angetrieben von der Unica Pro, einer professionellen Espressomaschine, die für höchste Präzision und Konsistenz im Gastronomiebetrieb gebaut wurde. Die Maschine unterstützt stabile Extraktionsparameter für ein verlässliches Geschmacksprofil in der Tasse.',
     tiles: [
       'Thermische Stabilität für konstante Extraktion',
       'Ausbalancierte Druckverteilung',
@@ -164,9 +164,9 @@ const de: Dict = {
     cta: 'Sichtmaschine',
   },
   pourOver: {
-    badge: ['100 % Konsistenz.', '0 % menschlicher Fehler.'],
-    heading: 'Präzisions-Pour-Over. Perfekt reproduziert.',
-    text: 'Wir verlassen uns nicht auf Bauchgefühl. Wir verlassen uns auf wiederholbare Profile. Indem wir Temperatur, Durchflussrate und Blooming (das Aufblühen des Kaffees) auf das Grad genau kontrollieren, garantieren wir, dass jede Tasse exakt so schmeckt, wie vom Master Roaster vorgesehen – in jedem einzelnen Store.',
+    badge: ['Wiederholbare Profile.', 'Klare Rezepte.'],
+    heading: 'Präzisions-Pour-Over. Klar dokumentiert.',
+    text: 'Statt Bauchgefühl setzen wir auf dokumentierte Brühprofile. Definierte Temperatur-, Durchfluss- und Blooming-Parameter helfen Teams dabei, eine konstante Tassenqualität anzustreben.',
     cta: 'Werden Sie Partner',
   },
   team: {
@@ -203,8 +203,8 @@ const de: Dict = {
     ip: 'Wir schützen unsere Markenidentität durch Markenanmeldungen beim Amt der Europäischen Union für geistiges Eigentum (EUIPO). Einige unserer Marken sind eingetragen, andere sind noch in Prüfung. „Eingetragen“ sagen wir nur bei einer Marke, die eingetragen ist.',
     cta: 'Werden Sie Partner',
     firstYearNote: 'Was ein Café erwirtschaftet, hängt vom Standort, von der Größe und vom eigenen Einsatz des Partners ab. Zahlen besprechen wir nur im persönlichen Gespräch – mit allen Hintergründen.',
-    stats: ['Zufriedener Kunde', 'Authentische Rezepte'],
-    ownCreations: '∞ Eigene Kreationen',
+    stats: ['Flagship-Café · Maxvorstadt', 'Partner-Plantagen · Indonesien'],
+    ownCreations: 'Single-Origin-Kaffee & Matcha',
     teamHeading: ['Das Kernteam', 'Fachkompetenz & Verantwortung'],
     teamText: 'Hinter Rasa gibt es keinen anonymen Vorstand.',
   },

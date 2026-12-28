@@ -151,8 +151,8 @@ export default function About() {
                 className="order-0 h-[401px] w-full flex-none rounded-xl object-cover md:h-[349px] md:rounded-[200px] lg:order-none lg:h-full lg:w-[362px]"
               />
               <div className="order-2 flex w-full flex-col items-start justify-center gap-2.5 overflow-clip md:flex-row lg:order-none lg:w-px lg:flex-1 lg:flex-col">
-                <Stat value="3,500+" label={t.stats[0]} />
-                <Stat value="65+" label={t.stats[1]} sub={t.ownCreations} />
+                <Stat value="Munich" label={t.stats[0]} />
+                <Stat value="Origin" label={t.stats[1]} sub={t.ownCreations} />
               </div>
             </div>
           </div>
