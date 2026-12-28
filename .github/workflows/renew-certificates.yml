@@ -1,0 +1,49 @@
+name: Renew certificates (app-dev)
+
+# The deploy only requests a certificate the first time. This run renews every
+# Let's Encrypt certificate on the server behind DO_HOST (certbot skips those
+# with more than 30 days left) and reloads the shared proxy.
+# This repository is public, so the log is public: print no secrets and no files.
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: renew-certificates
+  cancel-in-progress: false
+
+jobs:
+  renew:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Renew over SSH
+        uses: appleboy/ssh-action@7eaf76671a0d7eec5d98ee897acda4f968735a17 # v1.2.0
+        with:
+          host: ${{ secrets.DO_HOST }}
+          username: root
+          key: ${{ secrets.DO_SSH_KEY }}
+          command_timeout: 10m
+          script: |
+            set -eu
+            CONF=/var/www/RASA/INFRA/certbot/conf
+            WEBROOT=$(docker inspect rasa-shared-proxy --format '{{range .Mounts}}{{if eq .Destination "/var/lib/letsencrypt"}}{{.Source}}{{end}}{{end}}')
+            if [ -z "$WEBROOT" ]; then
+              echo "rasa-shared-proxy has no /var/lib/letsencrypt mount. Mounted targets:"
+              docker inspect rasa-shared-proxy --format '{{range .Mounts}}{{.Destination}} {{end}}'
+              exit 1
+            fi
+            status=0
+            docker run --rm \
+              -v "$CONF:/etc/letsencrypt" \
+              -v "$WEBROOT:/var/lib/letsencrypt" \
+              certbot/certbot renew --webroot -w /var/lib/letsencrypt --non-interactive || status=$?
+            # Reload also after a partial failure, so renewed certificates are served.
+            docker exec rasa-shared-proxy nginx -t
+            docker exec rasa-shared-proxy nginx -s reload
+            exit $status
