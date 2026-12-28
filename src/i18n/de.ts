@@ -43,7 +43,7 @@ const de: Dict = {
     items: [
       {
         tagline: 'Signature Crafted',
-        text: 'Unser Matcha wird extrem fein gemahlen, um seine natürliche grüne Farbe, sein weiches Aroma und sein klares Umami-Profil zu bewahren. Entwickelt für alle, die Fokus, Balance und reproduzierbare Qualität schätzen.',
+        text: 'Unser Matcha wird fein gemahlen, um seine natürliche kräftig grüne Farbe, sein weiches Aroma und seinen klaren Umami-Geschmack zu bewahren – für eine verlässliche Zubereitung.',
       },
       {
         tagline: 'Addicted to Quality',
@@ -93,8 +93,8 @@ const de: Dict = {
         text: 'Mit digitalen Mitgliedschaften und Prepaid-Pässen in der Rasa App gewinnen Partner wiederkehrende Stammgäste.',
       },
       {
-        title: 'Hardware-Free Strategie',
-        text: 'Keine teuren Kartenterminals. Das Smartphone des Kunden ist die Kasse (POS). Das reduziert dein Investitionsrisiko (CAPEX) drastisch.',
+        title: 'Schlanke Kassen-Hardware',
+        text: 'Gäste können direkt über ihr Smartphone bestellen und zahlen; das hält den Hardware-Bedarf am Tresen schlank neben Self-Order-Terminals (eigene TSE-Kasse ab Ende Q1 2027 geplant).',
       },
     ],
   },
@@ -128,7 +128,7 @@ const de: Dict = {
     text: ['Strukturierte Schulungen und gemeinsame Playbooks begleiten Partner-Teams ', 'bei Start und laufendem Café-Betrieb.'],
     cards: [
       { title: 'Onboarding & Austausch', text: 'Begleitete Einarbeitung in Betrieb, Marketing und Standortführung (laufende Partner-Runden geplant).' },
-      { title: 'Community', text: 'Du bist nie allein. Der Austausch mit erfahrenen Partnern verhindert Anfängerfehler.' },
+      { title: 'Community', text: 'Du bist nie allein. Gemeinsame Playbooks und der geplante Austausch im Netzwerk helfen, vermeidbare Fehler zu umgehen.' },
       { title: 'Der Effekt', text: 'Strukturiertes Onboarding gibt auch Quereinsteigern ab dem ersten Tag klare Abläufe an die Hand.' },
     ],
   },
@@ -143,7 +143,7 @@ const de: Dict = {
     items: [
       { title: 'Maßgeschneidertes Interior Design', text: 'Individuelle Raumplanung für deinen Standort.' },
       { title: 'Premium Launch Kit', text: 'Erstausstattung an Kaffee, Matcha, Kakao und Tee, plus gebrandete Mitarbeiterkleidung.' },
-      { title: 'Operativer Support', text: 'Onboarding vor Ort und eine vollständig finanzierte erste Marketingwoche.' },
+      { title: 'Operativer Support', text: 'Onboarding vor Ort und Unterstützung beim Launch-Marketing zur Eröffnung.' },
     ],
     words: [
       { phone: ['Maßgeschneidertes', 'Interior', 'Design.'], other: ['Maßgeschneidertes', 'Interior', 'Design.'] },
@@ -165,8 +165,8 @@ const de: Dict = {
   },
   pourOver: {
     badge: ['Wiederholbare Profile.', 'Klare Rezepte.'],
-    heading: 'Präzisions-Pour-Over. Perfekt reproduziert.',
-    text: 'Statt Bauchgefühl setzen wir auf dokumentierte Brühprofile. Definierte Temperatur-, Durchfluss- und Blooming-Parameter helfen Teams an jedem Standort zu gleichbleibender Qualität.',
+    heading: 'Präzisions-Pour-Over. Klar dokumentiert.',
+    text: 'Statt Bauchgefühl setzen wir auf dokumentierte Brühprofile. Definierte Temperatur-, Durchfluss- und Blooming-Parameter helfen Teams dabei, eine konstante Tassenqualität anzustreben.',
     cta: 'Werden Sie Partner',
   },
   team: {

@@ -48,6 +48,23 @@ const FORBIDDEN = [
   /garantiert absolut/i,
   /synced machine profiles/i,
   /Regelmäßige Runden/i,
+  /Star Chefs/i,
+  /any kitchen staff, anywhere/i,
+  /zero downtime/i,
+  /unlike competitors/i,
+  /100% ownership of customer data/i,
+  /most successful global FMCG/i,
+  /globally recognized brand/i,
+  /for their health/i,
+  /focus, balance/i,
+  /Fokus, Balance/i,
+  /experienced partners prevents/i,
+  /erfahrenen Partnern verhindert/i,
+  /phone is the POS/i,
+  /Smartphone des Kunden ist die Kasse/i,
+  /De-Skilling the Bar/i,
+  /Perfectly Replicated/i,
+  /Perfekt reproduziert/i,
 ]
 
 const EXPECTED_FILES = [

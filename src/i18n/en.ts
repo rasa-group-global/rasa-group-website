@@ -40,7 +40,7 @@ const en = {
     items: [
       {
         tagline: 'Signature Crafted',
-        text: 'Our matcha is finely milled to preserve its natural green color, smooth aroma, and clean umami profile. Designed for those who value focus, balance, and repeatable quality.',
+        text: 'Our matcha is finely milled to preserve its natural vibrant green color, smooth aroma, and clean umami taste. Crafted for repeatable preparation in every cup.',
       },
       {
         tagline: 'Addicted to Quality',
@@ -91,8 +91,8 @@ const en = {
         text: 'With digital memberships and prepaid passes in the Rasa App, guests come back regularly and build lasting loyalty.',
       },
       {
-        title: 'No-Hardware Strategy',
-        text: "No expensive terminals. The customer's phone is the POS. Drastically reduces your investment risk (CAPEX).",
+        title: 'App-First Ordering',
+        text: 'Guests can order and pay directly on their smartphone, reducing counter hardware complexity alongside dedicated self-order terminals (POS with TSE planned for Q1 2027).',
       },
     ],
   },
@@ -108,7 +108,7 @@ const en = {
     ],
   },
   process: {
-    heading: ['Engineering Perfection', 'De-Skilling the Bar'],
+    heading: ['Engineered Consistency', 'Clear Bar Workflows'],
     text: 'Consistent café quality depends on clear workflows. Standardized equipment and documented recipes make onboarding straightforward.',
     steps: [
       { title: 'THE UNICA PRO', text: 'Commercial espresso technology engineered for stable, repeatable extraction parameters.' },
@@ -128,7 +128,7 @@ const en = {
     text: ['Structured training and shared playbooks guide partner teams ', 'through café launch and everyday operations.'],
     cards: [
       { title: 'Onboarding & Exchange', text: 'Guided preparation on operations, marketing, and store management (partner sessions in preparation).' },
-      { title: 'Community', text: 'You are never alone. Exchange with experienced partners prevents beginner mistakes.' },
+      { title: 'Community', text: 'You are never alone. Shared playbooks and planned partner exchange help prevent avoidable mistakes.' },
       { title: 'Effect', text: 'Structured onboarding gives career changers clear processes from day one.' },
     ],
   },
@@ -143,7 +143,7 @@ const en = {
     items: [
       { title: 'Bespoke Interior Design.', text: 'Individualized spatial planning for your location.' },
       { title: 'Premium Launch Kit.', text: 'Initial stock of coffee, matcha, cacao, and tea, plus branded staff apparel.' },
-      { title: 'Operational Support.', text: 'Onsite onboarding and a fully funded first week of marketing' },
+      { title: 'Operational Support.', text: 'Onsite onboarding and launch marketing support during opening week.' },
     ],
     /** Scroll Text Distortion words on each panel image. */
     words: [
@@ -154,7 +154,7 @@ const en = {
   },
   unica: {
     heading: 'Precision Requires the Right Equipment',
-    text: 'Powered by the Unica Pro, a professional espresso machine built for precision and consistency in commercial environments. The machine ensures stable extraction parameters, allowing each cup to deliver a reliable and refined flavor profile.',
+    text: 'Powered by the Unica Pro, a professional espresso machine built for precision and consistency in commercial environments. The machine supports stable extraction parameters, helping each cup deliver a reliable flavor profile.',
     tiles: [
       'Thermal stability for consistent brewing',
       'Balanced pressure delivery',
@@ -166,8 +166,8 @@ const en = {
   },
   pourOver: {
     badge: ['Repeatable Profiles.', 'Clear Recipes.'],
-    heading: 'Precision Pour-Over. Perfectly Replicated.',
-    text: 'Instead of guesswork, we rely on documented brew profiles. Controlling temperature, flow rate, and bloom parameters helps teams reproduce each recipe consistently across locations.',
+    heading: 'Precision Pour-Over. Aimed at Consistency.',
+    text: 'Instead of guesswork, we rely on documented brew profiles. Controlling temperature, flow rate, and bloom parameters helps teams aim for consistent cup quality.',
     cta: 'Become a Partner',
   },
   team: {
