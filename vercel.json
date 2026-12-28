@@ -2,5 +2,5 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [{ "source": "/((?!llms\\.txt$|robots\\.txt$|sitemap\\.xml$|[0-9a-f]{32}\\.txt$).*)", "destination": "/index.html" }]
 }
