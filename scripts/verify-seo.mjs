@@ -38,6 +38,16 @@ const FORBIDDEN = [
   /Meteo-Marketing/i,
   /controlled by the cloud/i,
   /€195\/month/i,
+  /automated consistency in every cup/i,
+  /higher average ticket/i,
+  /maximize revenue per square meter/i,
+  /for key ingredients/i,
+  /dominate the global market/i,
+  /guarantees absolute loyalty/i,
+  /safe haven for the body/i,
+  /garantiert absolut/i,
+  /synced machine profiles/i,
+  /Regelmäßige Runden/i,
 ]
 
 const EXPECTED_FILES = [
@@ -53,7 +63,7 @@ const EXPECTED_FILES = [
   'de/about.html',
   'de/contact.html',
   'de/impressum.html',
-  '_404.html',
+  'errors/404.html',
   'llms.txt',
   'robots.txt',
   'sitemap.xml',
@@ -76,7 +86,7 @@ for (const [rel, expectedLang, expectedCanonical, expectedH1] of [
   ['de.html', 'lang="de"', 'https://rasagroup.global/de', '<h1'],
   ['about.html', 'lang="en"', 'https://rasagroup.global/about', '<h1'],
   ['de/impressum.html', 'lang="de"', 'https://rasagroup.global/de/impressum', '<h1'],
-  ['_404.html', 'lang="en"', 'https://rasagroup.global/404', '404'],
+  ['errors/404.html', 'lang="en"', 'https://rasagroup.global/404', '404'],
 ]) {
   const html = fs.readFileSync(path.join(DIST, rel), 'utf8')
   if (!html.includes(expectedLang)) throw new Error(`Wrong lang in ${rel}`)
@@ -98,7 +108,7 @@ for (const bundle of fs.readdirSync(path.join(DIST, 'assets'))) {
 }
 
 const nginx = fs.readFileSync(path.join(ROOT, 'nginx.conf'), 'utf8')
-if (!nginx.includes('=404;') || !nginx.includes('error_page 404 /_404.html;')) {
+if (!nginx.includes('=404;') || !nginx.includes('error_page 404 /errors/404.html;')) {
   throw new Error('nginx.conf must return real HTTP 404 for unknown routes')
 }
 

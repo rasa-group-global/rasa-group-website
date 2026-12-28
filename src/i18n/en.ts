@@ -55,7 +55,7 @@ const en = {
   story: {
     heading: ['Not just another franchise.', 'A scalable infrastructure.'],
     text: [
-      'Quality before speed: every location opens with our team on site.',
+      'Structured planning and clear workflows for every café.',
       'We invest your entry fee in your café: in planning, design and opening.',
       'Strong partners make a strong network.',
     ],
@@ -109,13 +109,13 @@ const en = {
   },
   process: {
     heading: ['Engineering Perfection', 'De-Skilling the Bar'],
-    text: 'The biggest challenge in gastronomy? Finding skilled staff. Standardized hardware and cloud profiles simplify onboarding.',
+    text: 'Consistent café quality depends on clear workflows. Standardized equipment and documented recipes make onboarding straightforward.',
     steps: [
       { title: 'THE UNICA PRO', text: 'Commercial espresso technology engineered for stable, repeatable extraction parameters.' },
-      { title: 'DOCUMENTED CONSISTENCY', text: 'Saved extraction profiles help teams keep pressure and temperature steady across shifts.' },
+      { title: 'DOCUMENTED CONSISTENCY', text: 'Saved extraction parameters keep pressure and temperature steady (cloud recipe sync planned).' },
       {
         title: 'RESULT',
-        text: 'Clear recipes and synced machine profiles help your team serve consistent quality across locations.',
+        text: 'Clear recipes and documented preparation help partner cafés serve consistent quality.',
       },
     ],
     cta: 'Become a Partner',
@@ -127,7 +127,7 @@ const en = {
     /** The break only shows on desktop. */
     text: ['Structured training and shared playbooks guide partner teams ', 'through café launch and everyday operations.'],
     cards: [
-      { title: 'Founder & Partner Exchange', text: 'Direct sessions on operations, marketing, and store management.' },
+      { title: 'Onboarding & Exchange', text: 'Guided preparation on operations, marketing, and store management (partner sessions in preparation).' },
       { title: 'Community', text: 'You are never alone. Exchange with experienced partners prevents beginner mistakes.' },
       { title: 'Effect', text: 'Structured onboarding gives career changers clear processes from day one.' },
     ],

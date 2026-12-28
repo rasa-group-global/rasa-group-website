@@ -58,7 +58,7 @@ const de: Dict = {
   story: {
     heading: ['Nicht einfach nur ein Franchise. Eine skalierbare Infrastruktur.'],
     text: [
-      'Qualität vor Tempo: Jeden Standort begleiten wir persönlich bis zur Eröffnung.',
+      'Klare Abläufe und strukturierte Vorbereitung für jedes Café.',
       'Deine Einstiegsgebühr investieren wir in dein Café: in Planung, Design und Eröffnung.',
       'Starke Partner machen das ganze Netzwerk stark.',
     ],
@@ -111,13 +111,13 @@ const de: Dict = {
   },
   process: {
     heading: ['Engineering Perfektion. Expertenwissen systematisiert.'],
-    text: 'Die größte Herausforderung in der Gastronomie? Gutes Fachpersonal zu finden. Standardisierte Maschinen und Cloud-Profile erleichtern die Einarbeitung.',
+    text: 'Verlässliche Café-Qualität braucht klare Abläufe. Standardisiertes Equipment und dokumentierte Rezepte erleichtern die Einarbeitung.',
     steps: [
       { title: 'DIE UNICA PRO', text: 'Gewerbliche Espresso-Technologie für stabile, wiederholbare Extraktionsparameter.' },
-      { title: 'DOKUMENTIERTE KONSISTENZ', text: 'Gespeicherte Extraktionsprofile helfen deinem Team, Druck und Temperatur im Alltag konstant zu halten.' },
+      { title: 'DOKUMENTIERTE KONSISTENZ', text: 'Gespeicherte Brühparameter halten Druck und Temperatur stabil (Cloud-Sync der Rezepte ist geplant).' },
       {
         title: 'DAS ERGEBNIS',
-        text: 'Klare Rezepte und synchronisierte Maschinenprofile helfen deinem Team an jedem Standort zu verlässlicher Qualität.',
+        text: 'Klare Rezepte und dokumentierte Zubereitung helfen Partner-Cafés zu verlässlicher Qualität.',
       },
     ],
     cta: 'Werden Sie Partner',
@@ -127,7 +127,7 @@ const de: Dict = {
     heading: ['Gastro Business School. ', 'Strukturiertes Onboarding.'],
     text: ['Strukturierte Schulungen und gemeinsame Playbooks begleiten Partner-Teams ', 'bei Start und laufendem Café-Betrieb.'],
     cards: [
-      { title: 'Direkter Austausch', text: 'Regelmäßige Runden zu Betrieb, Marketing und Standortführung.' },
+      { title: 'Onboarding & Austausch', text: 'Begleitete Einarbeitung in Betrieb, Marketing und Standortführung (laufende Partner-Runden geplant).' },
       { title: 'Community', text: 'Du bist nie allein. Der Austausch mit erfahrenen Partnern verhindert Anfängerfehler.' },
       { title: 'Der Effekt', text: 'Strukturiertes Onboarding gibt auch Quereinsteigern ab dem ersten Tag klare Abläufe an die Hand.' },
     ],
@@ -153,7 +153,7 @@ const de: Dict = {
   },
   unica: {
     heading: 'Präzision erfordert das richtige Equipment',
-    text: 'Angetrieben von der Unica Pro, einer professionellen Espressomaschine, die für höchste Präzision und Konsistenz im Gastronomiebetrieb gebaut wurde. Die Maschine garantiert absolut stabile Extraktionsparameter, sodass jede Tasse ein verlässliches und raffiniertes Geschmacksprofil liefert.',
+    text: 'Angetrieben von der Unica Pro, einer professionellen Espressomaschine, die für höchste Präzision und Konsistenz im Gastronomiebetrieb gebaut wurde. Die Maschine unterstützt stabile Extraktionsparameter für ein verlässliches Geschmacksprofil in der Tasse.',
     tiles: [
       'Thermische Stabilität für konstante Extraktion',
       'Ausbalancierte Druckverteilung',
