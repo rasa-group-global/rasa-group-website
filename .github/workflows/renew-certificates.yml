@@ -56,7 +56,9 @@ jobs:
             # /webroot or /var/lib/letsencrypt from the first issue.
             docker run --rm \
               -v "$CONF:/etc/letsencrypt" \
-              -v "$WEBROOT:/var/www/certbot"               -v "$WEBROOT:/var/lib/letsencrypt"               -v /var/www/RASA:/var/www/RASA \
+              -v "$WEBROOT:/var/www/certbot" \
+              -v "$WEBROOT:/var/lib/letsencrypt" \
+              -v /var/www/RASA:/var/www/RASA \
               -v "$WEBROOT:/webroot" \
               certbot/certbot renew --non-interactive $EXTRA || status=$?
             # Reload also after a partial failure, so renewed certificates are served.
