@@ -171,3 +171,70 @@ jobs:
 
             echo "Deployment Compro ($DOMAIN) Selesai!"
 
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Notify IndexNow after deploy
+        continue-on-error: true
+        timeout-minutes: 3
+        run: |
+          python3 - <<'PY'
+          import json
+          import pathlib
+          import re
+          import time
+          import urllib.parse
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          pub = pathlib.Path("public")
+          keys = [p for p in pub.glob("*.txt") if re.fullmatch(r"[0-9a-f]{32}", p.stem)]
+          if len(keys) != 1:
+              print("No single IndexNow key file in public/, skipping.")
+              raise SystemExit(0)
+          key = keys[0].stem
+
+          sm = ET.parse(pub / "sitemap.xml").getroot()
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [el.text.strip() for el in sm.findall(".//sm:loc", ns) if el.text]
+          if not urls:
+              raise SystemExit(0)
+          host = urllib.parse.urlparse(urls[0]).netloc
+          key_url = f"https://{host}/{key}.txt"
+          ua = {"User-Agent": "Rasa-IndexNow/1.0"}
+
+          verified = False
+          for _ in range(6):
+              try:
+                  check_req = urllib.request.Request(key_url, headers=ua)
+                  with urllib.request.urlopen(check_req, timeout=10) as resp:
+                      if resp.status == 200 and resp.read().decode("utf-8", "ignore").strip() == key:
+                          verified = True
+                          break
+              except Exception:
+                  pass
+              time.sleep(5)
+
+          if not verified:
+              print(f"Skipping IndexNow submit: {key_url} did not verify yet.")
+              raise SystemExit(0)
+
+          payload = json.dumps({
+              "host": host,
+              "key": key,
+              "keyLocation": key_url,
+              "urlList": urls,
+          }).encode("utf-8")
+          req = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=payload,
+              headers={"Content-Type": "application/json; charset=utf-8", **ua},
+              method="POST",
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=15) as resp:
+                  print(f"IndexNow HTTP {resp.status} for {len(urls)} URLs on {host}")
+          except Exception as err:
+              print(f"IndexNow submit warning: {err}")
+          PY
+
