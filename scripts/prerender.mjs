@@ -16,7 +16,7 @@ const ROUTES = [
   { path: '/de/about', out: ['de/about.html', 'de/about/index.html'], base: '/about', locale: 'de', key: 'about', index: true },
   { path: '/de/contact', out: ['de/contact.html', 'de/contact/index.html'], base: '/contact', locale: 'de', key: 'contact', index: true },
   { path: '/de/impressum', out: ['de/impressum.html', 'de/impressum/index.html'], base: '/imprint', locale: 'de', key: 'imprint', index: true },
-  { path: '/404', out: ['404.html'], base: '/404', locale: 'en', key: 'fallback', index: false },
+  { path: '/404', out: ['_404.html'], base: '/404', locale: 'en', key: 'fallback', index: false },
 ]
 
 // Fix /de base path so alternate hreflang points to / (en) and /de (de)

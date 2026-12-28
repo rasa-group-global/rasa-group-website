@@ -76,8 +76,8 @@ const de: Dict = {
   ecosystem: {
     heading: ['Das digitale Ökosystem.', 'Alles aus einer Hand.'],
     text: [
-      'Wir sind ein Tech-Unternehmen, getarnt als Kaffeemarke. Unser proprietäres Ökosystem',
-      ' verbindet Finanzen, Operations und Kundenbindung zu einer unschlagbaren Einheit.',
+      'Wir verbinden Spezialitätenkaffee mit eigener Software:',
+      ' Betrieb, Bestellung und Kundenbindung greifen in einer Plattform ineinander.',
     ],
     cards: [
       {
@@ -85,8 +85,8 @@ const de: Dict = {
         text: 'Deine Gäste zahlen mit ihrem Guthaben in der Rasa App.',
       },
       {
-        title: 'Meteo-Marketing KI',
-        text: 'Es regnet? Die App bewirbt "Warmes Gebäck". Hitzewelle? Sie bewirbt "Iced Matcha". Wir automatisieren die Nachfrage basierend auf Wetter und Events.',
+        title: 'Vernetzte Aktionen (geplant)',
+        text: 'Rundum verbindet saisonale Angebote und Menü-Updates mit der Bestell-App; KI-gestützte Aktionen sind für 2027 geplant.',
       },
       {
         title: 'Das Abo-Modell',
@@ -99,14 +99,14 @@ const de: Dict = {
     ],
   },
   retail: {
-    heading: ['Innovationen im Einzelhandel', 'Umsatzsteigerung jenseits des Ladengeschäfts'],
-    text: 'Wir akzeptieren nicht, dass die Einnahmen am Ausgang aufhören.',
+    heading: ['Handel im Café', 'Auch für zu Hause'],
+    text: 'Gäste nehmen den Rasa-Geschmack direkt vom Café mit nach Hause.',
     boxes: [
       {
-        title: 'Heimökosystem',
-        text: 'Mithilfe von firmeneigenen Kapseln (mit kontrollierten Druckprofilen) und Tropfbeuteln monetarisieren Sie den Heimkonsum Ihrer Kunden.',
+        title: 'Kaffee für zu Hause',
+        text: 'Single-Origin-Bohnen und Brühformate aus unserem Online-Shop bringen das Café-Erlebnis in den Alltag zu Hause.',
       },
-      { title: 'Upselling', text: 'Jeder Kunde ist ein potenzieller Einzelhandelskäufer, was Ihren Umsatz pro Quadratmeter erhöht.' },
+      { title: 'Im Store', text: 'Handgeformte Gläser, Tumbler und Retail-Artikel ergänzen das tägliche Café-Geschäft.' },
     ],
   },
   process: {
@@ -114,7 +114,7 @@ const de: Dict = {
     text: 'Die größte Herausforderung in der Gastronomie? Gutes Fachpersonal zu finden. Standardisierte Maschinen und Cloud-Profile erleichtern die Einarbeitung.',
     steps: [
       { title: 'DIE UNICA PRO', text: 'Gewerbliche Espresso-Technologie für stabile, wiederholbare Extraktionsparameter.' },
-      { title: 'AUTOMATISIERTE KONSISTENZ', text: 'Druckprofile und Temperaturen werden über Cloud-Profile vorgegeben – nicht nur nach Bauchgefühl.' },
+      { title: 'DOKUMENTIERTE KONSISTENZ', text: 'Gespeicherte Extraktionsprofile helfen deinem Team, Druck und Temperatur im Alltag konstant zu halten.' },
       {
         title: 'DAS ERGEBNIS',
         text: 'Klare Rezepte und synchronisierte Maschinenprofile helfen deinem Team an jedem Standort zu verlässlicher Qualität.',
@@ -124,8 +124,8 @@ const de: Dict = {
     showPhoto: 'Foto zeigen',
   },
   school: {
-    heading: ['Gastro Business School. ', 'Wir bauen Unternehmer auf.'],
-    text: ['Du kaufst ein Business, nicht nur eine Marke. Wir bieten Zugang zu Wissen, ', 'das normalerweise Tausende von Euro kostet.'],
+    heading: ['Gastro Business School. ', 'Strukturiertes Onboarding.'],
+    text: ['Strukturierte Schulungen und gemeinsame Playbooks begleiten Partner-Teams ', 'bei Start und laufendem Café-Betrieb.'],
     cards: [
       { title: 'Direkter Austausch', text: 'Regelmäßige Runden zu Betrieb, Marketing und Standortführung.' },
       { title: 'Community', text: 'Du bist nie allein. Der Austausch mit erfahrenen Partnern verhindert Anfängerfehler.' },

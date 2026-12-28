@@ -74,8 +74,8 @@ const en = {
     heading: ['The Digital Ecosystem', 'Connected by Design'],
     /** The break only shows on desktop. */
     text: [
-      'We are a tech company disguised as a coffee brand. Our proprietary ecosystem',
-      ' connects finance, operations, and retention into an unbeatable unit.',
+      'We are a hospitality concept powered by our own software ecosystem',
+      ' that connects operations, ordering, and customer loyalty in one platform.',
     ],
     cards: [
       {
@@ -83,8 +83,8 @@ const en = {
         text: 'Your guests pay with their wallet in the Rasa App.',
       },
       {
-        title: 'Meteo-Marketing AI',
-        text: 'Raining? The App pushes "Warm Pastry". Heatwave? It pushes "Iced Matcha". We automate demand based on weather and events.',
+        title: 'Connected Promotions (Planned)',
+        text: 'Rundum connects seasonal offers and menu updates with the café’s ordering app, with AI-assisted promotions planned for 2027.',
       },
       {
         title: 'The Subscription Model',
@@ -97,14 +97,14 @@ const en = {
     ],
   },
   retail: {
-    heading: ['Retail Innovation', 'Revenue Beyond the Shop'],
-    text: "We don't accept that revenue stops at the exit door.",
+    heading: ['Retail Innovation', 'Beyond the Café Counter'],
+    text: 'Guests can take Rasa flavors home alongside their café visit.',
     boxes: [
       {
-        title: 'Home Ecosystem',
-        text: "Through proprietary capsules (controlled pressure profiles) and Drip Bags, you monetize the customer's home consumption",
+        title: 'Home Brewing',
+        text: 'Single-origin coffee beans and brew formats in our online shop extend the café experience into everyday home brewing.',
       },
-      { title: 'Upsell', text: 'Every customer is a potential retail buyer, increasing your revenue per square meter.' },
+      { title: 'In-Store Retail', text: 'Glassware, tumblers, and retail coffee complement daily hospitality service.' },
     ],
   },
   process: {
@@ -112,7 +112,7 @@ const en = {
     text: 'The biggest challenge in gastronomy? Finding skilled staff. Standardized hardware and cloud profiles simplify onboarding.',
     steps: [
       { title: 'THE UNICA PRO', text: 'Commercial espresso technology engineered for stable, repeatable extraction parameters.' },
-      { title: 'AUTOMATED CONSISTENCY', text: 'Pressure profiles and temperature are controlled by the cloud, not only by individual memory.' },
+      { title: 'DOCUMENTED CONSISTENCY', text: 'Saved extraction profiles help teams keep pressure and temperature steady across shifts.' },
       {
         title: 'RESULT',
         text: 'Clear recipes and synced machine profiles help your team serve consistent quality across locations.',
@@ -123,9 +123,9 @@ const en = {
   },
   school: {
     /** The break is hidden on phone. */
-    heading: ['Gastro Business School ', 'We Build Entrepreneurs'],
+    heading: ['Gastro Business School ', 'Structured Onboarding'],
     /** The break only shows on desktop. */
-    text: ['You buy a business, not just a brand. We provide access ', 'to knowledge that usually costs thousands.'],
+    text: ['Structured training and shared playbooks guide partner teams ', 'through café launch and everyday operations.'],
     cards: [
       { title: 'Founder & Partner Exchange', text: 'Direct sessions on operations, marketing, and store management.' },
       { title: 'Community', text: 'You are never alone. Exchange with experienced partners prevents beginner mistakes.' },
