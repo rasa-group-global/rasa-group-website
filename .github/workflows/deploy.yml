@@ -136,7 +136,7 @@ jobs:
               echo "server {" > $PROXY_CONF
               echo "    listen 80;" >> $PROXY_CONF
               echo "    server_name $DOMAIN $WWW_DOMAIN;" >> $PROXY_CONF
-              echo "    location /.well-known/acme-challenge/ { root /var/lib/letsencrypt; }" >> $PROXY_CONF
+              echo "    location /.well-known/acme-challenge/ { root /var/www/certbot; }" >> $PROXY_CONF
               echo "    location / { return 301 https://$DOMAIN\$request_uri; }" >> $PROXY_CONF
               echo "}" >> $PROXY_CONF
               echo "server {" >> $PROXY_CONF
