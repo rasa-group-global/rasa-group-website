@@ -40,9 +40,9 @@ jobs:
           script: |
             set -eu
             CONF=/var/www/RASA/INFRA/certbot/conf
-            WEBROOT=$(docker inspect rasa-shared-proxy --format '{{range .Mounts}}{{if eq .Destination "/var/lib/letsencrypt"}}{{.Source}}{{end}}{{end}}')
+            WEBROOT=$(docker inspect rasa-shared-proxy --format '{{range .Mounts}}{{if eq .Destination "/var/www/certbot"}}{{.Source}}{{end}}{{end}}')
             if [ -z "$WEBROOT" ]; then
-              echo "rasa-shared-proxy has no /var/lib/letsencrypt mount. Mounted targets:"
+              echo "rasa-shared-proxy has no /var/www/certbot mount. Mounted targets:"
               docker inspect rasa-shared-proxy --format '{{range .Mounts}}{{.Destination}} {{end}}'
               exit 1
             fi
@@ -51,11 +51,12 @@ jobs:
             EXTRA=
             if [ "$DRY_RUN" = "true" ]; then EXTRA=--dry-run; fi
             status=0
-            # The stored settings say /webroot (first issue) or /var/lib/letsencrypt;
-            # both are the folder the proxy serves challenges from.
+            # The proxy serves challenges from /var/www/certbot and, for some sites,
+            # from their own folder under /var/www/RASA. Stored settings may name
+            # /webroot or /var/lib/letsencrypt from the first issue.
             docker run --rm \
               -v "$CONF:/etc/letsencrypt" \
-              -v "$WEBROOT:/var/lib/letsencrypt" \
+              -v "$WEBROOT:/var/www/certbot"               -v "$WEBROOT:/var/lib/letsencrypt"               -v /var/www/RASA:/var/www/RASA \
               -v "$WEBROOT:/webroot" \
               certbot/certbot renew --non-interactive $EXTRA || status=$?
             # Reload also after a partial failure, so renewed certificates are served.
