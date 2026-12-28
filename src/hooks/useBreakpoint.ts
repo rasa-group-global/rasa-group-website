@@ -9,7 +9,8 @@ const QUERIES: [Breakpoint, string][] = [
   ['desktop', '(min-width: 1200px)'],
 ]
 
-const current = (): Breakpoint => QUERIES.find(([, q]) => window.matchMedia(q).matches)?.[0] ?? 'desktop'
+const current = (): Breakpoint =>
+  typeof window === 'undefined' ? 'desktop' : (QUERIES.find(([, q]) => window.matchMedia(q).matches)?.[0] ?? 'desktop')
 
 export function useBreakpoint(): Breakpoint {
   const [bp, setBp] = useState(current)

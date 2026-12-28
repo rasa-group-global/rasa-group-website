@@ -29,7 +29,7 @@ const en = {
     text: {
       pre: '',
       brand: 'Rasa Group Global',
-      post: " breaks the status quo by combining Indonesia's untapped exclusivity, German engineering precision, and a scalable tech ecosystem to create a strictly profitable gastronomy business model.",
+      post: ' combines Indonesian coffee origins, precision brewing equipment, and connected hospitality software in one scalable concept.',
     },
     cta: 'Become a Partner',
   },
@@ -48,16 +48,16 @@ const en = {
       },
       {
         tagline: 'Taste of Authenticity',
-        text: 'Rasa Indonesia brings home-style Indonesian dishes to a global audience. Each recipe uses original spices, traditional techniques, and carefully sourced ingredients to preserve real flavors.',
+        text: 'Rasa Indonesia brings home-style Indonesian comfort dishes to an international audience, inspired by authentic regional recipes.',
       },
     ],
   },
   story: {
     heading: ['Not just another franchise.', 'A scalable infrastructure.'],
     text: [
-      'We limit our annual openings to guarantee excellence.',
-      "We invest your entry fee in your café: in planning, design and opening.",
-      'We only win when you are profitable',
+      'Quality before speed: every location opens with our team on site.',
+      'We invest your entry fee in your café: in planning, design and opening.',
+      'Strong partners make a strong network.',
     ],
   },
   heritage: {
@@ -71,7 +71,7 @@ const en = {
     ],
   },
   ecosystem: {
-    heading: ['The Digital Ecosystem', 'Your Profit Engine'],
+    heading: ['The Digital Ecosystem', 'Connected by Design'],
     /** The break only shows on desktop. */
     text: [
       'We are a tech company disguised as a coffee brand. Our proprietary ecosystem',
@@ -88,7 +88,7 @@ const en = {
       },
       {
         title: 'The Subscription Model',
-        text: 'With "Rasa Ritual" and annual passes, we turn volatile walk-in customers into guaranteed recurring revenue (MRR). You start the month with cash flow already secured',
+        text: 'With digital memberships and prepaid passes in the Rasa App, guests come back regularly and build lasting loyalty.',
       },
       {
         title: 'No-Hardware Strategy',
@@ -109,13 +109,13 @@ const en = {
   },
   process: {
     heading: ['Engineering Perfection', 'De-Skilling the Bar'],
-    text: 'The biggest risk in gastronomy? Finding skilled staff. We eliminated this risk.',
+    text: 'The biggest challenge in gastronomy? Finding skilled staff. Standardized hardware and cloud profiles simplify onboarding.',
     steps: [
-      { title: 'THE UNICA PRO', text: 'We use medical-grade technology that creates reproducible quality.' },
-      { title: 'AUTOMATED CONSISTENCY', text: 'Pressure profiles and temperature are controlled by the cloud, not the barista.' },
+      { title: 'THE UNICA PRO', text: 'Commercial espresso technology engineered for stable, repeatable extraction parameters.' },
+      { title: 'AUTOMATED CONSISTENCY', text: 'Pressure profiles and temperature are controlled by the cloud, not only by individual memory.' },
       {
         title: 'RESULT',
-        text: 'Your coffee in Berlin tastes exactly like ours in Munich—even if a beginner is standing behind the bar.',
+        text: 'Clear recipes and synced machine profiles help your team serve consistent quality across locations.',
       },
     ],
     cta: 'Become a Partner',
@@ -127,9 +127,9 @@ const en = {
     /** The break only shows on desktop. */
     text: ['You buy a business, not just a brand. We provide access ', 'to knowledge that usually costs thousands.'],
     cards: [
-      { title: 'Daily Live Coaching', text: 'Access to expert calls (Leadership, Tax, Marketing) twice a day' },
+      { title: 'Founder & Partner Exchange', text: 'Direct sessions on operations, marketing, and store management.' },
       { title: 'Community', text: 'You are never alone. Exchange with experienced partners prevents beginner mistakes.' },
-      { title: 'Effect', text: 'We turn career changers into high-performance CEOs.' },
+      { title: 'Effect', text: 'Structured onboarding gives career changers clear processes from day one.' },
     ],
   },
   strategic: {
@@ -141,7 +141,7 @@ const en = {
   },
   receive: {
     items: [
-      { title: 'Bespoke Interior Design.', text: 'Individualized planning for your space (approx. €6,000 value).' },
+      { title: 'Bespoke Interior Design.', text: 'Individualized spatial planning for your location.' },
       { title: 'Premium Launch Kit.', text: 'Initial stock of coffee, matcha, cacao, and tea, plus branded staff apparel.' },
       { title: 'Operational Support.', text: 'Onsite onboarding and a fully funded first week of marketing' },
     ],
@@ -165,9 +165,9 @@ const en = {
     cta: 'View Machine',
   },
   pourOver: {
-    badge: ['100% Consistency.', '0% Human Error.'],
+    badge: ['Repeatable Profiles.', 'Clear Recipes.'],
     heading: 'Precision Pour-Over. Perfectly Replicated.',
-    text: 'We don’t rely on guesswork. We rely on repeatable profiles. By controlling temperature, flow rate, and bloom to the exact degree, we guarantee that every cup tastes exactly as the Master Roaster intended—in every single store.',
+    text: 'Instead of guesswork, we rely on documented brew profiles. Controlling temperature, flow rate, and bloom parameters helps teams reproduce each recipe consistently across locations.',
     cta: 'Become a Partner',
   },
   team: {
@@ -206,8 +206,8 @@ const en = {
     cta: 'Become a Partner',
     /** Framer keeps the trailing space of the first line, which nudges it left. */
     firstYearNote: 'What a café earns depends on its location, its size and the partner’s own work. We talk about figures only in a personal conversation, with the full context.',
-    stats: ['Satisfied Customer', 'Authentic Recipes'],
-    ownCreations: '∞ Own Creations',
+    stats: ['Flagship Café · Maxvorstadt', 'Partner Plantations · Indonesia'],
+    ownCreations: 'Single-Origin Beans & Matcha',
     teamHeading: ['The Core Team', 'Expertise & Ownership'],
     teamText: 'Behind Rasa, there is no anonymous board.',
   },

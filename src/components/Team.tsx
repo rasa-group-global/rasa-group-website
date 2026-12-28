@@ -234,10 +234,11 @@ export default function Team({ layout }: { layout: 'ticker' | 'grid' }) {
           {(copy) => tiles('w-[342px] flex-none', copy)}
         </Ticker>
       )}
-      {createPortal(
-        <AnimatePresence>{active && <TeamDetail key={active.slug} member={active} onClose={() => setActive(null)} />}</AnimatePresence>,
-        document.body,
-      )}
+      {typeof document !== 'undefined' &&
+        createPortal(
+          <AnimatePresence>{active && <TeamDetail key={active.slug} member={active} onClose={() => setActive(null)} />}</AnimatePresence>,
+          document.body,
+        )}
     </>
   )
 }
