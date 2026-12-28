@@ -9,6 +9,11 @@ on:
   schedule:
     - cron: '17 3 * * *'
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Test against the staging service, change no certificate
+        type: boolean
+        default: false
 
 permissions: {}
 
@@ -23,12 +28,15 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Renew over SSH
+        env:
+          DRY_RUN: ${{ inputs.dry_run || false }}
         uses: appleboy/ssh-action@7eaf76671a0d7eec5d98ee897acda4f968735a17 # v1.2.0
         with:
           host: ${{ secrets.DO_HOST }}
           username: root
           key: ${{ secrets.DO_SSH_KEY }}
           command_timeout: 10m
+          envs: DRY_RUN
           script: |
             set -eu
             CONF=/var/www/RASA/INFRA/certbot/conf
@@ -38,11 +46,18 @@ jobs:
               docker inspect rasa-shared-proxy --format '{{range .Mounts}}{{.Destination}} {{end}}'
               exit 1
             fi
+            # Which method and folder each certificate was issued with (no keys, no account).
+            grep -HE '^(authenticator|webroot_path|[a-z0-9.-]+\.[a-z]+) *=' "$CONF"/renewal/*.conf | sed "s#$CONF/renewal/##" || true
+            EXTRA=
+            if [ "$DRY_RUN" = "true" ]; then EXTRA=--dry-run; fi
             status=0
+            # The stored settings say /webroot (first issue) or /var/lib/letsencrypt;
+            # both are the folder the proxy serves challenges from.
             docker run --rm \
               -v "$CONF:/etc/letsencrypt" \
               -v "$WEBROOT:/var/lib/letsencrypt" \
-              certbot/certbot renew --webroot -w /var/lib/letsencrypt --non-interactive || status=$?
+              -v "$WEBROOT:/webroot" \
+              certbot/certbot renew --non-interactive $EXTRA || status=$?
             # Reload also after a partial failure, so renewed certificates are served.
             docker exec rasa-shared-proxy nginx -t
             docker exec rasa-shared-proxy nginx -s reload
